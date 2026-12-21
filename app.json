@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "PexTok",
+    "slug": "pextok",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pextok",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#000000" },
+    "android": {
+      "package": "com.reangallegos.pextok",
+      "adaptiveIcon": { "backgroundColor": "#000000" }
+    },
+    "extra": { "eas": { "projectId": "TU-PROJECT-ID" } }
+  }
+}
